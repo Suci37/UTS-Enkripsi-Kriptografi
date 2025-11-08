@@ -1,0 +1,104 @@
+.judul {
+  color: #ffffff;
+  padding-top: 50px;
+  margin-bottom: 40px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.tombol {
+  padding-top: 150px;
+}
+
+/* animasi teks opsional */
+.ml16 {
+  color: #ffffff;
+  padding: 40px 0;
+  font-weight: 800;
+  font-size: 4em;
+  text-transform: uppercase;
+  letter-spacing: 0.5em;
+  overflow: hidden;
+}
+  
+.ml16 .letter {
+  display: inline-block;
+  line-height: 1em;
+}
+
+/* FORM UTAMA */
+.formulir {
+  max-width: 400px;
+  margin-top: 40px; /* dinaikkan sedikit agar posisinya lebih center */
+  margin-bottom: 0;
+  background: rgba(0, 0, 0, 0.4); /* transparansi hitam lembut */
+  border-radius: 15px;             /* sudut melengkung */
+  padding: 25px 30px 20px 30px;    /* padding dalam form */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); /* bayangan halus */
+  backdrop-filter: blur(4px);      /* efek kaca halus */
+  -webkit-backdrop-filter: blur(4px);
+}
+
+/* label dan input agar jaraknya pas */
+label {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.formulir .form-label {
+  margin-bottom: 4px; /* jarak label dan input */
+}
+
+.formulir .mb-3 {
+  margin-bottom: 12px; /* jarak antar kolom */
+}
+
+.formulir input.form-control {
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+/* Tombol login */
+.formulir button {
+  margin-top: 5px;
+  margin-bottom: 8px;
+  width: 100px;
+  font-weight: 600;
+}
+
+/* teks bawah "Belum punya akun?" */
+p.putih {
+  color: #ffffff !important;
+  text-align: center;
+  font-size: 0.95rem;
+  margin-top: 8px;
+  margin-bottom: 0;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+/* Link Daftar warna biru seperti hyperlink */
+p.putih a {
+  color: #0d6efd !important; /* warna biru link standar */
+  text-decoration: underline !important;
+  font-weight: 600;
+  margin-left: 4px;
+  transition: 0.3s;
+}
+
+/* Saat kursor diarahkan ke link */
+p.putih a:hover {
+  color: #0a58ca !important;
+  text-decoration: underline;
+}
+
+/* Responsif untuk layar kecil */
+@media (max-width: 576px) {
+  .formulir {
+    max-width: 90%;
+    padding: 20px;
+  }
+
+  .judul {
+    font-size: 1.5rem;
+  }
+}

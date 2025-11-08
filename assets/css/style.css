@@ -1,0 +1,30 @@
+/* judul besar */
+.ml16 {
+  color: #ffffff;
+  padding: 12px 0 !important;   /* sebelumnya 6px 0 → tambahkan sedikit ruang */
+  margin-bottom: 8px !important;
+  font-weight: 800;
+  font-size: 3.2em;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  overflow: hidden;
+}
+
+/* teks “Selamat datang…” dan “Silahkan daftar…” */
+.judul {
+  color: #ffffff;
+  padding-top: 12px !important;   /* sebelumnya 6px */
+  margin-bottom: 16px !important; /* sebelumnya 6px */
+  line-height: 1.4 !important;    /* beri sedikit kelonggaran antarbaris */
+}
+
+/* tombol daftar dan login */
+.tombol {
+  padding-top: 24px !important;   /* sebelumnya 8px → beri jarak lebih */
+  margin-top: 0 !important;
+}
+
+/* netralisasi margin heading bawaan */
+h1, h2, h3 {
+  margin: 0 !important;
+}
